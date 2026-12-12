@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043584890721",
+    "project_id": "chargespot-e92cd",
+    "storage_bucket": "chargespot-e92cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043584890721:android:a68a41d0f82c5df44df720",
+        "android_client_info": {
+          "package_name": "com.example.chargespot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJtpWrFpzrtPFiIsKdGjtorz_dmhmCQ0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
